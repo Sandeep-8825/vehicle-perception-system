@@ -1,0 +1,11 @@
+data/
+runs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+yolov8n.pt
+*.h5
+
+detection_result.jpg
+confusion_matrix.png
